@@ -1,0 +1,101 @@
+{
+  "cache_hits": 2,
+  "cache_misses": 1,
+  "cache_evictions": 0,
+  "cache_hit_rate_pct": 66.67,
+  "cumulative_savings_usd": 0.003,
+  "cache_size": 1,
+  "total_requests": 12,
+  "total_passed": 6,
+  "latency_history_ms": [
+    55.763,
+    25.443,
+    4.057,
+    0.157,
+    0.326,
+    61.595,
+    25.151,
+    1.805,
+    0.159,
+    0.154,
+    30.119,
+    5.195
+  ],
+  "avg_latency_ms": 17.494,
+  "p95_latency_ms": 55.763,
+  "event_log": [
+    {
+      "ts": 1783786081.023,
+      "blocked": false,
+      "cache_hit": false,
+      "latency_ms": 55.763
+    },
+    {
+      "ts": 1783786081.215,
+      "blocked": false,
+      "cache_hit": true,
+      "latency_ms": 25.443
+    },
+    {
+      "ts": 1783786081.353,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 4.057
+    },
+    {
+      "ts": 1783786081.48,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 0.157
+    },
+    {
+      "ts": 1783786081.553,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 0.326
+    },
+    {
+      "ts": 1783834506.948,
+      "blocked": false,
+      "cache_hit": false,
+      "latency_ms": 61.595
+    },
+    {
+      "ts": 1783834507.117,
+      "blocked": false,
+      "cache_hit": true,
+      "latency_ms": 25.151
+    },
+    {
+      "ts": 1783834507.234,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 1.805
+    },
+    {
+      "ts": 1783834507.373,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 0.159
+    },
+    {
+      "ts": 1783834507.411,
+      "blocked": true,
+      "cache_hit": false,
+      "latency_ms": 0.154
+    },
+    {
+      "ts": 1783835025.11,
+      "blocked": false,
+      "cache_hit": false,
+      "latency_ms": 30.119
+    },
+    {
+      "ts": 1783835028.667,
+      "blocked": false,
+      "cache_hit": true,
+      "latency_ms": 5.195
+    }
+  ],
+  "total_blocked": 6
+}
